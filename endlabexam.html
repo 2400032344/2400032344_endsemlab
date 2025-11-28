@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: #fff;
+      padding: 20px;
+      width: 300px;
+      border-radius: 8px;
+    }
+    .event-card {
+      padding: 15px;
+      background: #f2f2f2;
+      width: 200px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="event-card" onclick="openModal()">
+  <h3>Music Concert</h3>
+  <p>Click for details</p>
+</div>
+
+<div class="modal" id="eventModal">
+  <div class="modal-content">
+    <h3>Music Concert</h3>
+    <p>Date: 25 Feb 2025</p>
+    <p>Location: City Auditorium</p>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script>
+  function openModal() {
+    document.getElementById("eventModal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("eventModal").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
